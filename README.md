@@ -12,12 +12,6 @@
 - **Báo cáo:** doanh thu, lợi nhuận gộp (không tính đơn nợ), xuất file CSV.
 - **Sao lưu:** lưu dữ liệu (.db) về thư mục Downloads.
 
-## 📱 Giao diện
-
-| Bán hàng | Giỏ hàng | Sản phẩm | Đơn hàng | Cửa hàng |
-|---|---|---|---|---|
-| ![Bán hàng](screenshots/ban-hang.jpg) | ![Giỏ hàng](screenshots/gio-hang.jpg) | ![Sản phẩm](screenshots/san-pham.jpg) | ![Đơn hàng](screenshots/don-hang.jpg) | ![Cửa hàng](screenshots/cua-hang.jpg) |
-
 ## 🚀 Cài đặt
 
 1. Tải file APK ở mục **Releases**.
